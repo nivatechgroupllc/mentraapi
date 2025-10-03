@@ -1,0 +1,10 @@
+{
+    "name": "api-min",
+    "private": true,
+    "scripts": {
+      "dev": "vercel dev",
+      "start": "vercel dev",
+      "build": "echo skip"
+    }
+  }
+  
